@@ -2,20 +2,14 @@ import streamlit as st
 
 
 st.title("first UI")
+
 st.title("second UI")
-st.header("header UI")
-st.subheader("header UI")
-st.write("write UI")
-st.caption("caption UI")
-
-x=st.text_input("Enter your order name")
-st.write("Value we got is:", x)
-
-y=st.text_input("Enter your quantity")
-st.write("User quantity:", y)
-
-
-
+st.header("header")
+st.subheader("sub header")
+st.write("write ui")
+st.caption("caption")
+name=st.text_input("enter your name")
+st.write("name:",name)
 # st.write("hello world")
 
 # st.text("this is plain text")
